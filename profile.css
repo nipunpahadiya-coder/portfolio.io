@@ -1,7 +1,3 @@
-/* ===== Google Font ===== */
-/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap'); */
-
-/* ===== Global CSS ===== */
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +12,6 @@ body {
     line-height: 1.7;
 }
 
-/* ===== Header ===== */
 header {
     width: 100%;
     position: sticky;
@@ -55,14 +50,13 @@ header hr {
     background: #334155;
 }
 
-/* ===== Main Section ===== */
+
 main {
     width: 90%;
     max-width: 1200px;
     margin: auto;
 }
 
-/* ===== Section Headings ===== */
 h1 {
     font-size: 35px;
     color: #38bdf8;
@@ -82,7 +76,7 @@ h1::after {
     border-radius: 10px;
 }
 
-/* ===== About Section ===== */
+
 .int {
     display: flex;
     justify-content: center;
@@ -117,7 +111,6 @@ h1::after {
     color: #cbd5e1;
 }
 
-/* ===== Skills Section ===== */
 .block {
     width: 100%;
     margin: 30px auto;
@@ -146,14 +139,12 @@ h1::after {
     box-shadow: 0 8px 25px rgba(56, 189, 248, 0.15);
 }
 
-/* Important: Your HTML uses Image with capital I */
 .container .Image {
     width: 100%;
     height: 110px;
     object-fit: contain;
 }
 
-/* ===== Projects Section ===== */
 .box {
     background: #172033;
     border: 1px solid #26364e;
@@ -187,7 +178,6 @@ h1::after {
     border: 2px solid #334155;
 }
 
-/* ===== Qualifications Section ===== */
 #qualifications + .box li {
     font-size: 20px !important;
     padding: 12px;
@@ -196,7 +186,7 @@ h1::after {
     border-radius: 8px;
 }
 
-/* ===== Contact Section ===== */
+
 #contact {
     margin-bottom: 35px;
 }
@@ -227,18 +217,13 @@ main > a:hover {
     box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
 }
 
-/* ===== Footer ===== */
+
 footer {
     height: 50px;
     background: #080d19;
     border-top: 1px solid #26364e;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
-
-/* Tablets and small laptops */
 @media (max-width: 992px) {
 
     main {
@@ -258,7 +243,6 @@ footer {
     }
 }
 
-/* Mobile devices */
 @media (max-width: 600px) {
 
     header {
@@ -328,7 +312,6 @@ footer {
     }
 }
 
-/* Very small mobile devices */
 @media (max-width: 360px) {
 
     .send {
@@ -352,7 +335,7 @@ footer {
     }
 }
 
-/* Large desktop */
+
 @media (min-width: 1400px) {
 
     main {
