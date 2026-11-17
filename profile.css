@@ -1,0 +1,369 @@
+/* ===== Google Font ===== */
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap'); */
+
+/* ===== Global CSS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+/* ===== Header ===== */
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11, 17, 32, 0.95);
+    backdrop-filter: blur(12px);
+    padding: 15px 5%;
+}
+
+.send {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.the {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+
+.the:hover {
+    color: #38bdf8;
+}
+
+header hr {
+    margin-top: 15px;
+    border: none;
+    height: 1px;
+    background: #334155;
+}
+
+/* ===== Main Section ===== */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== Section Headings ===== */
+h1 {
+    font-size: 35px;
+    color: #38bdf8;
+    text-transform: capitalize;
+    margin-top: 65px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #38bdf8;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* ===== About Section ===== */
+.int {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.int a {
+    display: block;
+}
+
+.int .Image {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+}
+
+.text {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #172033;
+    border-radius: 15px;
+    border: 1px solid #26364e;
+}
+
+.text p {
+    font-size: 16px;
+    text-align: justify;
+    color: #cbd5e1;
+}
+
+/* ===== Skills Section ===== */
+.block {
+    width: 100%;
+    margin: 30px auto;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.container a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #172033;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #26364e;
+    transition: 0.3s ease;
+}
+
+.container a:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.15);
+}
+
+/* Important: Your HTML uses Image with capital I */
+.container .Image {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+
+/* ===== Projects Section ===== */
+.box {
+    background: #172033;
+    border: 1px solid #26364e;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 25px 0;
+}
+
+.box ol {
+    padding-left: 25px;
+}
+
+.box li {
+    color: #38bdf8;
+    margin: 20px 0 12px;
+}
+
+.box strong {
+    color: #f1f5f9;
+}
+
+.box video {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    max-height: 380px;
+    object-fit: contain;
+    background: #000;
+    margin: 15px auto 30px;
+    border-radius: 12px;
+    border: 2px solid #334155;
+}
+
+/* ===== Qualifications Section ===== */
+#qualifications + .box li {
+    font-size: 20px !important;
+    padding: 12px;
+    margin: 10px 0;
+    background: #202d43;
+    border-radius: 8px;
+}
+
+/* ===== Contact Section ===== */
+#contact {
+    margin-bottom: 35px;
+}
+
+main > a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 90px;
+    margin: 10px 20px 40px;
+    padding: 12px;
+    background: #172033;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: 0.3s ease;
+}
+
+.in {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+main > a:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
+}
+
+/* ===== Footer ===== */
+footer {
+    height: 50px;
+    background: #080d19;
+    border-top: 1px solid #26364e;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablets and small laptops */
+@media (max-width: 992px) {
+
+    main {
+        width: 92%;
+    }
+
+    .send {
+        gap: 20px;
+    }
+
+    .container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px;
+    }
+
+    .send {
+        gap: 12px 18px;
+    }
+
+    .the {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    h1 {
+        font-size: 27px;
+        margin-top: 45px;
+    }
+
+    .int .Image {
+        width: 180px;
+        height: 180px;
+    }
+
+    .text {
+        padding: 18px;
+    }
+
+    .text p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .container a {
+        padding: 15px;
+    }
+
+    .container .Image {
+        height: 85px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    .box video {
+        max-height: 250px;
+    }
+
+    #qualifications + .box li {
+        font-size: 16px !important;
+    }
+
+    main > a {
+        width: 65px;
+        height: 65px;
+        margin: 8px;
+    }
+}
+
+/* Very small mobile devices */
+@media (max-width: 360px) {
+
+    .send {
+        gap: 10px;
+    }
+
+    .the {
+        font-size: 11px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container .Image {
+        height: 70px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Large desktop */
+@media (min-width: 1400px) {
+
+    main {
+        max-width: 1250px;
+    }
+
+    .text p {
+        font-size: 17px;
+    }
+
+    .container {
+        gap: 35px;
+    }
+}
